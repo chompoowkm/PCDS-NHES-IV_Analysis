@@ -260,26 +260,3 @@ stcox ib0.TFI_5gr i.age_gr i.sex_gr edu_year i.w_index2_2 i.pa_inadq_2
 estat phtest, detail
 ```[cite: 3]
 
----
-
-### 3. วิธีอัปโหลดขึ้น GitHub และโหลด `.zip` ส่ง SNAPP (ไม่ต้องใช้คำสั่ง Git)
-
-<Steps>
-  <Step subtitle="1 นาที" title="สร้าง Repository ใหม่บน GitHub">
-    ล็อกอินเข้า [github.com](https://github.com) คลิกปุ่ม **+** มุมขวาบน แล้วเลือก **New repository** ตั้งชื่อ (เช่น `PCDS-NHES4-Code`) เลือกเป็น **Public** แล้วกด **Create repository**
-    *Verification:* หน้าเว็บจะพาเข้าสู่หน้า Repository ว่างๆ ที่มีลิงก์ให้สร้างหรืออัปโหลดไฟล์
-  </Step>
-  <Step subtitle="1 นาที" title="อัปโหลดไฟล์ทั้ง 2 ไฟล์">
-    ในหน้า Repository ให้คลิกลิงก์ **uploading an existing file** จากนั้นลากไฟล์ `README.md` และ `PCDS_analysis.do` ที่เซฟไว้ลงไปในกรอบ แล้วกดปุ่มสีเขียว **Commit changes** ด้านล่าง
-    *Verification:* หน้าหลักของ Repository จะแสดงชื่อไฟล์ทั้ง 2 ไฟล์ และแสดงเนื้อหาของ `README.md` จัดรูปแบบสวยงามอยู่ด้านล่าง
-  </Step>
-  <Step subtitle="30 วินาที" title="ดาวน์โหลดเป็น .zip เพื่อส่งในระบบ SNAPP">
-    กดปุ่มสีเขียว **Code** มุมขวาบนของรายการไฟล์ แล้วเลือก **Download ZIP** คุณจะได้ไฟล์ `.zip` ที่มีทั้ง 2 ไฟล์พร้อมอัปโหลดเข้าช่อง **Supplementary** ในระบบ SNAPP ทันที (และสามารถนำลิงก์ GitHub ไปใส่ในหัวข้อ *Code Availability* ของเปเปอร์ได้ด้วยครับ)
-    *Verification:* ได้ไฟล์ `.zip` ลงในเครื่อง เมื่อเปิดดูข้างในจะเห็น `README.md` และ `PCDS_analysis.do` ครบถ้วน
-  </Step>
-</Steps>
-
-<ElicitationsGroup message="หากต้องการปรับแต่งเพิ่มเติมก่อนอัปโหลด:">
-  <Elicitation label="เพิ่มตาราง Variable Definitions ใน README" query="ช่วยเพิ่มตาราง Variable Definitions (Data Dictionary) จากไฟล์ Word เดิมเข้าไปใน README.md ให้ด้วย"/>
-  <Elicitation label="ร่างข้อความ Code Availability สำหรับเปเปอร์" query="ช่วยร่างประโยค Code Availability Statement ภาษาอังกฤษสำหรับใส่ในตัว Manuscript โดยอ้างอิงทั้งไฟล์ Supplementary .zip และ GitHub"/>
-</ElicitationsGroup>
