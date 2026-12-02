@@ -258,5 +258,4 @@ restore
 stset Time_year_survival, failure(Mortality == 1)
 stcox ib0.TFI_5gr i.age_gr i.sex_gr edu_year i.w_index2_2 i.pa_inadq_2
 estat phtest, detail
-```[cite: 3]
 
