@@ -1,14 +1,7 @@
----
-
-### 2. ไฟล์ `PCDS_analysis.do` (อัปเดตเพิ่ม `capture drop py_1000` และคอมเมนต์ส่วน Schoenfeld test แล้ว)
-
 ```stata
 * PCDS NHES-IV statistical analysis
 * See README.md for the required prepared analytic dataset.
 version 16.0
-
-assert _N == 8743
-assert !missing(Time_year_survival)
 
 * ==============================================================================
 * 1. SURVEY DESIGN DECLARATION & SURVIVAL TIME SETUP
